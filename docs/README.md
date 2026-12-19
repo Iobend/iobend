@@ -6,7 +6,7 @@ keywords:
 ---
 
 # IOBend Documentation
- 
+
 > [!WARNING]
 > **LEGACY / ARCHIVED DOCUMENTATION**  
 > This documentation represents an earlier, CLI-only stage of IOBend. For current documentation covering the complete **IOBend Unified Developer Experience Platform and Ecosystem** (Web, CLI, IDE Extensions, SDK), please visit the official live documentation at [iobend.com/docs](https://iobend.com/docs).

@@ -2,7 +2,7 @@
 
 This document outlines the strategic direction and planned features for IOBend. Our roadmap is subject to change based on community feedback and emerging technologies.
 
-## Version 1.0 (Current Focus)
+## Version 1.0 (Released)
 
 The initial stable release focused on core developer environment diagnostics.
 
@@ -10,16 +10,16 @@ The initial stable release focused on core developer environment diagnostics.
 - **`auth`**: Centralized authentication management for various platforms and CLI tools.
 - **`ui`**: Local interactive visual interface for exploring diagnostics.
 
-## Version 1.1
+## Version 2.x (Current Focus — v2.6.4)
 
-Expanding ecosystem support and deeper integrations.
+Bringing unified developer workflows, encrypted secrets, scanning, and governed agent automation to IOBend.
 
-- **Docker Support**: Built-in container validation and optimization checks.
-- **Kubernetes Support**: Kubeconfig analysis and cluster connectivity diagnostics.
-- **Node Manager**: Integration with `nvm`, `fnm`, `volta`, etc.
-- **Package Managers**: Enhanced support for `npm`, `yarn`, `pnpm`, `pip`, `cargo`, and `go mod`.
+- **Encrypted Local Vault**: AES-256-GCM secret storage separated from `.iobend/project.json` with authenticated backup encryption.
+- **Multi-Ecosystem Security Scanning**: Monorepo-aware auditing across Node.js (`npm`/`pnpm`/`yarn`), Python, Go, and Rust with explicit incomplete-scan reporting.
+- **Governed Autonomous Agent**: Detect → Analyze → Propose → Human Approval → Execute & Verify lifecycle with safety guardrails.
+- **IDE & Infrastructure**: VS Code extension with stdin-based secret handling and multi-cloud Terraform engine.
 
-## Version 2
+## Version 2 (Completed Foundations)
 
 Bringing intelligence and cloud connectivity to IOBend.
 
